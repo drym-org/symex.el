@@ -299,7 +299,9 @@ as special cases here."
 (defun symex-lisp--point-at-start-p ()
   "Check if point is at the start of a symex."
   (and (not (eolp))
-       (not (looking-at-p symex--re-right))
+       (not (symex-right-p))
+       (not (or (symex-comment-line-p)
+                (symex-inline-comment-p)))
        (or (symex-left-p)                           ; |(*
            (symex--special-left-p)                  ; |'(*
            ;; looking at the start of any non-whitespace:
