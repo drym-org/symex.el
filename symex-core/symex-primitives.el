@@ -531,6 +531,12 @@ INCLUDE-SEPARATOR."
         (fixup-whitespace))
     (error nil)))
 
+(defun symex--forward-line-preserving-column (&optional count)
+  "Like `forward-line' but preserves column."
+  (let ((col (current-column)))
+    (forward-line count)
+    (move-to-column col)))
+
 (defun symex--primitive-enter ()
   "Take necessary actions as part of entering Symex mode, at a primitive level."
   (if (symex-ts-available-p)

@@ -308,7 +308,7 @@ Leaps COUNT times, defaulting to once."
 This moves down COUNT lines in terms of buffer coordinates, rather than
 structurally in terms of the tree."
   (interactive "p")
-  (forward-line count)
+  (symex--forward-line-preserving-column count)
   (symex-select-nearest-in-line))
 
 (eldoc-add-command 'symex-next-visual-line)
@@ -319,7 +319,7 @@ structurally in terms of the tree."
 This moves up COUNT lines in terms of buffer coordinates, rather than
 structurally in terms of the tree."
   (interactive "p")
-  (forward-line (- count))
+  (symex--forward-line-preserving-column (- count))
   (symex-select-nearest-in-line))
 
 (eldoc-add-command 'symex-previous-visual-line)
