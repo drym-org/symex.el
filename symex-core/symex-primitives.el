@@ -532,7 +532,9 @@ INCLUDE-SEPARATOR."
     (error nil)))
 
 (defun symex--forward-line-preserving-column (&optional count)
-  "Like `forward-line' but preserves column."
+  "Like `forward-line' but preserves column.
+
+Move COUNT lines."
   (let ((col (current-column)))
     (forward-line count)
     (move-to-column col)))
