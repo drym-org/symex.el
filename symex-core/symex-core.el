@@ -106,7 +106,14 @@ Symex's Lisp support should still be usable on these older versions."
     (dolist (mode-name (symex-get-lisp-modes))
       (let ((mode-hook (intern (concat (symbol-name mode-name)
                                        "-hook"))))
-        (add-hook mode-hook #'symex-lisp-mode))))
+        (add-hook mode-hook #'symex-lisp-mode)))
+    ;; also enable symex-lisp-mode in all
+    ;; open lisp buffers
+    (dolist (buf (buffer-list))
+      (with-current-buffer buf
+        (when (and (not symex-lisp-mode)
+                   (member major-mode (symex-get-lisp-modes)))
+          (symex-lisp-mode 1)))))
   (symex-ts--init))
 
 (defun symex-disable ()
