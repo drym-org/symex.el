@@ -1191,9 +1191,12 @@ The vanilla mode line in Emacs does show some textual indication of your current
 
 @cindex Easy Entry Into Symex Mode
 
-Here are a few user-contributed recipes for easy entry into Symex mode. Currently, these recipes are relevant specifically for Evil users, but they may suggest approaches for users of other modal systems or vanilla Emacs. If you have a recipe to contribute for another such UI, please get in touch.
+Here are a few user-contributed recipes for easy entry into Symex mode, whether from vanilla Emacs or from an Evil state such as Insert state or Normal state. If you have a recipe to contribute for another such UI, please get in touch.
 
 @enumerate
+
+@item
+@@0ax-christin @url{https://github.com/drym-org/symex.el/issues/180, uses Escape to return to Symex mode in vanilla Emacs}, emulating a Vim-like modal experience without using Evil.
 
 @item
 For Evil users, user @@doyougnu suggests binding your local leader to @code{,} (instead of the default, @code{\}), which frees up @code{\} to be used as entry into Symex Mode. This is convenient as @code{\} feels like another @code{Esc} but dedicated to Symex mode instead of Normal state. The drawback is that @code{,} is an otherwise useful key in Normal state (for in-line repeat search backwards). Although, using it for the local leader is a widely used pattern by Vim and Evil users, and if you are one of them, then this might be a good option for you.
