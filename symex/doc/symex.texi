@@ -1201,10 +1201,10 @@ For Evil users, user @@doyougnu suggests binding your local leader to @code{,} (
 With this option, entering Symex from Normal state is convenient, but you'd still need to visit Normal state on your way to Symex mode from Insert state.
 
 @item
-This recipe to @url{https://github.com/drym-org/symex.el/issues/24#issuecomment-815110143, alternate Symex and Normal} by @@tommy-mor provides another option, making it convenient to alternate between Symex and Normal modes, starting in Symex mode when leaving Insert state.
+@@tommy-mor provides a recipe to @url{https://github.com/drym-org/symex.el/issues/24#issuecomment-815110143, alternate Symex and Normal} modes, starting in Symex mode when leaving Insert state.
 
 @item
-This recipe to @url{https://github.com/drym-org/symex.el/issues/164#issuecomment-3431456812, additionally remember the most recent editing mode} by @@jmckernon builds upon the previous recipe to also keep track of the most recent mode from which Insert state is entered.
+@@jmckernon builds upon the previous recipe to @url{https://github.com/drym-org/symex.el/issues/164#issuecomment-3431456812, also keep track of the most recent mode} from which Insert state is entered, so that Escaping returns to that mode in a context-sensitive way.
 
 @end enumerate
 
